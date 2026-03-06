@@ -1,0 +1,114 @@
+version: "3.1"
+
+intents:
+  - ask_jcp_aura_info
+  - ask_aura_capabilities
+  - ask_aura_key_features
+  - ask_aura_kpis
+  - ask_jcp_modules
+  - ask_how_to_interact_aura
+  - ask_aura_access_vs_insight
+  - ask_aura_feedback
+  - aura_prompting_guidance
+  - aura_telecom_specialization
+  - ask_aura_supported_modules
+  - ask_airfiber_odcpe_supported_types
+  - ask_ubr_supported_types
+  - ask_complaints_capabilities
+  - ask_prompt_style_for_aura_questions
+  - ask_aura_error_message_reason
+  - greet
+  - goodbye
+  - thanks
+  - smalltalk
+
+responses:
+
+  utter_jcp_aura_info:
+    - text: >
+        {"intent": "ask_jcp_aura_info", "confidence": 1.0, "module": "Aura_FAQ", "message":"JCP Aura is a purposebuilt AI chatbot assistant integrated into the JCP platform. It helps users quickly navigate JCP modules and fetch Radio Access Network KPIs using simple, natural language. Aura is not a general chatbot - it's trained specifically for JCP navigation and radio network analytics."}
+
+  utter_aura_capabilities:
+    - text: >
+        {"intent": "ask_aura_capabilities", "confidence": 1.0, "module": "Aura_FAQ", "message":"Aura can help you:\n\n1. Navigate to JCP modules like Layers, Dashboards, Reports, Work Orders\n\n2. Fetch RAN KPIs like Traffic, Throughput, Drop Rate, Availability\n\n3. Provide quick Access mode shortcuts and indepth KPI Insights mode\n\n4. Suggest recommended questions for beginners\n\n5. Offer structured answers for faster decisions"}
+
+  utter_aura_key_features:
+    - text: >
+        {"intent": "ask_aura_key_features", "confidence": 1.0, "module": "Aura_FAQ", "message":"Aura's key features include:\n\n1. Language Querying - Ask questions in everyday English\n\n2. AURA Access - Quick navigation + direct access to JCP module\n\n3. AURA Insight - Analytical answers for KPIs\n\n4. Smart Suggestions - Predefined prompts to guide new users\n\n5. Feedback Mechanism - Thumbs up/down + comment\n\n6. Resizable Chat Window - Move/resize while working on JCP\n\n7. Structured Prompting Model - What + Statistic + Metric + Geography + Time"}
+
+  utter_aura_kpis:
+    - text: >
+        {"intent": "ask_aura_kpis", "confidence": 1.0, "module": "Aura_FAQ", "message":"Aura provides insights for Performance Management (PM) KPIs:\nTotal Traffic, Data Traffic, Voice Traffic, Voice Erlangs, Total FWA Traffic, DL User Throughput, DL Throughput FWA, Voice Call Drops, VOLTE Call Drop Rate, VONR Call drop Rate, RRC Drop rate, RRC Success rate, LTE Session setup success rate, PDU session setup success rate, VOLTE Setup success rate, VONR Setup success rate, Average RRC Connected users, Active UE DL, Active UE UL, Avg CQI, DL PRB Utilization, UL PRB Utilization, Handover success rate\n\nAura provides insights for Fault Management (FM) KPIs at any geography:\nLive Outage Site Count, Live Outage Cell Count, Live Colo Outage Site Count, Live FWA Serving Outage Site Count, Live FWA Serving Outage Cell Count, List of Live Outage Sites, List of Live Outage Cells, List of Live Colo Outage Sites, List of Live FWA Serving Outage Sites, List of Live FWA Serving Outage Cells, Status of SAP ID, All Alarm Count, Outage Alarm Count, Performance Degrading Alarm Count, Non-Service Affecting Alarm Count, Informational Alarm Count, List of All Alarms, List of Outage Alarms, List of Performance Degrading Alarms, List of Non-Service Affecting Alarms, List of Informational Alarms, Network Availability"}
+
+  utter_jcp_modules:
+    - text: >
+        {"intent": "ask_jcp_modules", "confidence": 1.0, "module": "Aura_FAQ", "message":"AURA Access provides quick navigation to the following JCP modules:\n\n1. Home Page\n\n2. Layers\n\n3. Reports\n\n4. Dashboards & Modules"}
+
+  utter_how_to_interact_aura:
+    - text: >
+        {"intent": "ask_how_to_interact_aura", "confidence": 1.0, "module": "Aura_FAQ", "message":"Just type your question in natural language. Here are some examples:\n\n1. Show me DL throughput for Mumbai in the last 7 days.\n\n2. Take me to the Layers module.\n\n3. Open PM Dashboard.\n\n4. What is the FWA traffic trend for Gujarat?"}
+
+  utter_aura_access_vs_insight:
+    - text: >
+        {"intent": "ask_aura_access_vs_insight", "confidence": 1.0, "module": "Aura_FAQ", "message":"Aura has two modes:\n\nAURA Access:\n- Quick navigation to any JCP module\n- Simple questions like 'Open Reports', 'Go to Dashboards'\n\nAURA Insight:\n- Handles analytical KPI queries\n- Gives structured responses for FM/PM KPIs\n\nUse Access mode for quick navigation and Insight mode for detailed KPI analysis."}
+
+  utter_aura_feedback:
+    - text: >
+        {"intent": "ask_aura_feedback", "confidence": 1.0, "module": "Aura_FAQ", "message":"You can give feedback using:\n\n1. Thumbs Up/Down - Quick feedback on response quality\n\n2. Comments - Detailed feedback on what went wrong\n\nThis feedback is used by the Monitoring & Improvement layer to tune intents, entities, and training data to better understand your queries."}
+
+  utter_aura_prompting_guidance:
+    - text: >
+        {"intent": "aura_prompting_guidance", "confidence": 1.0, "module": "Aura_FAQ", "message":"Yes! Aura provides a Prompting Framework that helps structure queries.\n\nFormat:\nWhat + Statistic + Metric + Geography + Time\nExample:\nShow average FWA throughput in Mumbai for the last 3 days."}
+
+  utter_aura_telecom_specialization:
+    - text: >
+        {"intent": "aura_telecom_specialization", "confidence": 1.0, "module": "Aura_FAQ", "message":"Aura is specialized for telecom and RAN analytics.\n\nKey differences:\n• Trained only on JCP modules and RAN KPIs\n• Uses JCP's backend systems for accurate data retrieval\n• Understands telecom terms like PM, FM, FWA, throughput, and traffic\n• Implements Jio business rules (for example, default analysis like last 7 days)"}
+  
+  utter_ask_aura_supported_modules:
+    - text: >
+        {"intent": "ask_aura_supported_modules", "confidence": 1.0, "module": "Aura_FAQ", "message":"JCP Aura currently integrated with below modules:\n\n1. Performance Management\n\n2. Fault Management\n\n3. Master Database of sites\n\n4. Master Data based on ODCPE/Air Fiber\n\n5. Complaints\n\n6. Air Fiber with UBR"}
+  
+  utter_ask_airfiber_odcpe_supported_types:
+    - text: >
+        {"intent": "ask_airfiber_odcpe_supported_types", "confidence": 1.0, "module": "Aura_FAQ", "message":"JCP Aura delivers comprehensive visibility into AirFiber services (ODCPE, Sub6, and FWA) by integrating LSRsourced data with insights from the Jio Inventory Management System (IMS)\n\nThe module enables users to track ODCPE device distribution across multiple geographies, including PAN India, Zone, RAG State, and Jio Gentre levels. It also provides performance insights based on bestserving cells captured in LSR, along with geographical attributes, customer counts, and TAC (Type Allocation Code) details. In\n\naddition, Aura classifies AirFiber devices by activly status to simplify operational monitoring\n\nActive: Devices carrying more than 100 Mbps of traffic in a day\n\nIdle: Devices carrying less than 100 Mbps of traffic for 7 consecutive days\n\nInactive: Devices carrying less than 100 Mbps of traffic for 45 consecutive days\n\nThis structured visibility helps teams effectively monitor utilization, analyze performance, and maintain the overall operational health of the Airfiber network."}
+  
+  utter_ask_ubr_supported_types:
+    - text: >
+        {"intent": "ask_ubr_supported_types", "confidence": 1.0, "module": "Aura_FAQ", "message":"JCP Aura supports UBR functionality, enabling visibility of A6 devices mapped with Có units and allowing users to retrieve essential operational and inventory information through structured queries. It offers comprehensive geographical insights across PAN India, including Zone, RAG State, and lio Centre levels, along with operating frequency details. Users can easily access A6 and C6 device serial numbers, review detailed A6-C6 mapping data, and obtain corresponding building IDs. This capability helps teams track device deployments, verify mappings, and efficiently monitor distribution across diverse geographies."}
+  
+  utter_ask_complaints_capabilities:
+    - text: >
+        {"intent": "ask_complaints_capabilities", "confidence": 1.0, "module": "Aura_FAQ", "message":"Complaints of 4G & 5G are currently available, where as in future will bring FWA related complaints too.\n\nMajorly Coverage, Voice, Data, SMS, Video & Escalation categories & its related sub categories like accessibility, browsing & drop etc.. are available for reference under Aura\n\nYou can asked the complaints at any geographical level like Zone, circle, JC, SAPID & even at Cell level too, also can check the day wsie trend, highest/worst amongst and repeated too.\n\n4G, 5G Complaints are currently available but in future you will get FWA complaints as well as RCA of 4G & 5G complaints too.\n\nTrend, Worst/Highest, Repeated these are the indicators Aura currently support for Complaints"}
+
+  utter_ask_prompt_style_for_aura_questions:
+    - text: >
+        {"intent": "ask_prompt_style_for_aura_questions", "confidence": 1.0, "module": "Aura_FAQ", "message":"To get the most accurate and insightful responses from JCP AURA, it's important to structure your queries clearly. AURA is optimized to understand natural language, but using a consistent format\n\nWhat + Statistic (total, count, avg, etc.) + Metric (availability, outage, traffic, etc.) + Size/Unit (if needed) + Geography (PAN India, Zone, City, Site, etc.) + Time (date/week)\n\nensures faster and more relevant results. Whether you're checking availability, traffic, or outage data, this prompt style helps JCP AURA interpret your intent precisely"}
+
+  utter_ask_aura_error_message_reason:
+    - text: >
+        {"intent": "ask_aura_error_message_reason", "confidence": 1.0, "module": "Aura_FAQ", "message":"If a question is asked for KPIs that are not trained, the JCP Aura will respond with error message, please read message to get more details and rephrase your question or ask question from integrated modules/KPIs."}
+
+  utter_greet:
+    - text: >
+        {"intent": "greet", "confidence": 1.0, "module": "Generic_Bot", "message":"Hello! How can I help you today?"}
+
+  utter_goodbye:
+    - text: >
+        {"intent": "goodbye", "confidence": 1.0, "module": "Generic_Bot", "message":"Goodbye! Have a great day."}
+
+  utter_thanks:
+    - text: >
+        {"intent": "thanks", "confidence": 1.0, "module": "Generic_Bot", "message":"You're welcome!"}
+
+  utter_smalltalk:
+    - text: >
+        {"intent": "smalltalk", "confidence": 1.0, "module": "Generic_Bot", "message":"I'm doing well! Thanks for asking."}
+  
+  utter_fallback:
+    - text: >
+        {"intent": "fallback", "confidence": 1.0, "module": "Fallback", "message":"Sorry, I didn't understand that. Could you rephrase?"}
+
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: false

@@ -1,0 +1,285 @@
+version: "3.1"
+
+nlu:
+
+- intent: ask_jcp_aura_info
+  examples: |
+    - What exactly is JCP Aura?
+    - What is JCP Aura and what does it do?
+    - How would you describe JCP Aura in simple terms?
+    - What is the purpose of the JCP Aura chatbot?
+    - What role does Aura play inside the JCP platform?
+    - What makes JCP Aura different from a regular chatbot?
+    - Why was JCP Aura created for the JCP ecosystem?
+    - How does Aura help users within JCP?
+    - What kind of assistant is JCP Aura?
+    - What problems does Aura solve for JCP users?
+    - What is JCP Aura?
+
+- intent: ask_aura_capabilities
+  examples: |
+    - What kind of tasks can Aura help with?
+    - What types of actions can I perform using JCP Aura?
+    - What jobs or functions does Aura assist users with inside JCP?
+    - What can Aura help me do on the JCP platform?
+    - Which operations does Aura simplify for JCP users?
+    - What activities can Aura automate or speed up for me?
+    - How does Aura make my daily JCP workflow easier?
+    - What user tasks are supported through AURA Access and AURA Insight?
+    - What specific tasks is Aura designed to assist with in radio network analysis?
+    - What can Aura do for me?
+
+- intent: ask_aura_key_features
+  examples: |
+    - What are the top features Aura provides?
+    - What are the key capabilities that Aura offers?
+    - What standout features does JCP Aura come with?
+    - What makes Aura powerful or unique within JCP?
+    - What functionalities can I expect from Aura?
+    - What are the main highlights of the Aura experience?
+    - Which core features define how Aura helps users?
+    - What tools and abilities does Aura provide for daily operations?
+    - What important features should users know about Aura?
+    - How does Aura enhance navigation and KPI analysis through its features?
+    - What feature set does Aura include for RAN analytics and JCP navigation?
+    - What are Aura's key features?
+
+- intent: ask_aura_kpis
+  examples: |
+    - Which KPIs are currently available in Aura?
+    - What KPIs can Aura provide insights on today?
+    - Which performance and fault KPIs are supported by Aura right now?
+    - What KPI categories does Aura currently handle?
+    - What network metrics can I query through Aura?
+    - Which PM and FM KPIs are enabled in Aura at this stage?
+    - What data points can Aura fetch from the JCP backend?
+    - What are the KPIs Aura can analyze in its current version?
+    - Which radio network KPIs are integrated into Aura for testing and validation?
+    - What measurement indicators does Aura support for analytics?
+    - What KPI information is available when using Aura Insight today?
+    - What types of KPIs can Aura answer today?
+
+- intent: ask_jcp_modules
+  examples: |
+    - Which modules are available in AURA Access?
+    - What platform modules can Aura Access take me to?
+    - Which JCP sections are supported by Aura Access navigation?
+    - What areas of the JCP platform can Aura open for me through Access mode?
+    - Which UI modules are currently enabled inside Aura Access?
+    - What JCP pages can I quickly navigate to using Aura Access?
+    - Which system modules does Aura Access provide shortcuts to?
+    - What navigation options does Aura Access offer today?
+    - Which key JCP components are integrated with Aura Access?
+    - What modules can I directly launch via Aura Access commands?
+    - Which parts of the JCP interface are Aura Access-ready at this stage?
+    - Which JCP modules can Aura navigate to?
+
+- intent: ask_how_to_interact_aura
+  examples: |
+    - How do I start using Aura?
+    - How can I begin interacting with JCP Aura?
+    - What's the first step to use Aura inside the JCP platform?
+    - Where do I find Aura to start using it?
+    - How do I initiate a conversation with Aura?
+    - What do I need to do to get Aura up and running?
+    - How do I begin typing queries into Aura for navigation or KPIs?
+    - What's the simplest way to start using Aura for the first time?
+    - How do I interact with Aura?
+
+- intent: ask_aura_access_vs_insight
+  examples: |
+    - What are the two Aura modes and how are they different?
+    - Can you explain the difference between Aura Access and Aura Insight?
+    - What does each mode - Access and Insight - actually do?
+    - How do the two modes in Aura function?
+    - What is the purpose of having Access mode vs Insight mode?
+    - How are the two Aura modes used in day-to-day operations?
+    - What sets Aura's Access mode apart from its Insight mode?
+    - When should I use Access mode and when should I use Insight mode?
+    - What capabilities does each of Aura's two modes provide?
+    - Why does Aura have two modes and what does each one offer to users?
+    - What's the difference between Aura Access and Aura Insight?
+    - There are two modes. What do they mean?
+
+- intent: ask_aura_feedback
+  examples: |
+    - What if Aura gives the wrong answer?
+    - How do I report if Aura responds incorrectly?
+    - What should I do when Aura's answer is not accurate?
+    - How can I give feedback on a wrong response from Aura?
+    - What steps do I take if Aura misunderstands my query?
+    - How do I notify the system when Aura gives an unexpected output?
+    - How can I let Aura know that the answer wasn't helpful?
+    - What is the process for flagging an incorrect reply from Aura?
+    - How do I use the feedback feature if Aura gets something wrong?
+    - What options do I have if Aura's response doesn't match what I asked?
+    - How do I help improve Aura when I spot an inaccurate response?
+    - How do I give feedback to Aura?
+
+- intent: aura_prompting_guidance
+  examples: |
+    - Can Aura help new users understand how to ask questions?
+    - Does Aura guide users with question templates?
+    - Does Aura help users by suggesting how to frame their questions?
+    - Can Aura provide sample prompts to guide my queries?
+    - Does Aura show examples of how to ask questions?
+    - Can Aura guide me on how to structure my query?
+    - Does Aura provide a format for asking questions?
+    - How does Aura help users frame their queries?
+    - Are there any prompt examples provided by Aura?
+    - Does Aura suggest how I should ask questions?
+
+- intent: aura_telecom_specialization
+  examples: |
+    - What makes Aura different from a normal chatbot?
+    - How is Aura specialized for telecom?
+    - What makes Aura uniquely suited for radio network analysis?
+    - How is Aura tailored specifically for telecom and RAN use cases?
+    - In what ways is Aura different from a general AI chatbot for telecom tasks?
+    - How does Aura understand telecom KPIs better than generic assistants?
+    - What telecom specific knowledge is Aura trained on?
+    - How does Aura support FM and PM KPIs and RAN analytics effectively?
+    - Why is Aura considered a domain specialized chatbot for JCP and telecom?
+    - How does Aura use telecom datasets and business rules in its responses?
+
+- intent: ask_aura_supported_modules
+  examples: |
+    - Which all module or feature supported by Aura?
+    - What modules and features can Aura currently handle?
+    - Which JCP components are integrated with Aura today?
+    - What functionalities and modules does Aura support right now?
+    - Which platform areas can Aura access or provide insights for?
+    - What features are enabled in Aura Access and Aura Insight?
+    - Which features of the JCP platform are Aura ready?
+    - What supported modules and KPI features are available through Aura?
+    - Which parts of JCP's ecosystem does Aura currently connect with?
+
+- intent: ask_airfiber_odcpe_supported_types
+  examples: |
+    - What types of Air Fiber ODCPE Sub 6 FWA can Aura answer today?
+    - Which Air Fiber ODCPE Sub 6 FWA are currently available in Aura?
+    - What Air Fiber ODCPE Sub 6 FWA can Aura provide insights on today?
+    - Which Air Fiber ODCPE Sub 6 FWA are supported by Aura right now?
+    - What Air Fiber ODCPE Sub 6 FWA categories does Aura currently handle?
+    - What Air Fiber ODCPE Sub 6 FWA metrics can I query through Aura?
+    - Which Air Fiber ODCPE Sub 6 FWA are enabled in Aura at this stage?
+    - What data points for Air Fiber ODCPE Sub 6 FWA can Aura fetch from the JCP backend?
+    - What are the Air Fiber ODCPE Sub 6 FWA Aura can analyze in its current version?
+    - Which Air Fiber ODCPE Sub 6 FWA are integrated into Aura for testing and validation?
+    - What indicators of Air Fiber ODCPE Sub 6 FWA does Aura support for analytics?
+    - What Air Fiber ODCPE Sub 6 FWA information is available when using Aura Insight today?
+
+- intent: ask_ubr_supported_types
+  examples: |
+    - What types of UBR can Aura answer today?
+    - Which UBR are currently available in Aura?
+    - What UBR can Aura provide insights on today?
+    - Which UBR are supported by Aura right now?
+    - What UBR categories does Aura currently handle?
+    - What UBR metrics can I query through Aura?
+    - Which UBR are enabled in Aura at this stage?
+    - What data points for UBR can Aura fetch from the JCP backend?
+    - What are the UBR Aura can analyze in its current version?
+    - Which UBR are integrated into Aura for testing and validation?
+    - What indicators of UBR does Aura support for analytics?
+    - What UBR information is available when using Aura Insight today?
+
+- intent: ask_complaints_capabilities
+  examples: |
+    - Which Complaints are currently available in Aura?
+    - What Complaints categories does Aura currently handle?
+    - What Complaints metrics can I query through Aura?
+    - What data points for Complaints can Aura fetch from the JCP backend?
+    - What indicators of Complaints does Aura support for analytics?
+    - What complaint types are supported in Aura?
+    - Which complaint data can Aura show?
+    - What complaint insights are available in Aura?
+    - What complaint analytics can Aura provide?
+    - Can Aura show complaint trends or repeated complaints?
+
+- intent: ask_prompt_style_for_aura_questions
+  examples: |
+    - How can I ask question to JCP Aura?
+    - How can I ask questions
+    - What is prompt style?
+    - How should I construct my questions?
+    - I am writing right question but not getting response?
+    - Why JCP Aura is not able to understand my question?
+    - Why I am not able to get answer of my questions?
+    - How should I structure queries for Aura?
+    - What is the correct way to ask Aura questions?
+    - How should prompts be written for JCP Aura?
+
+- intent: ask_aura_error_message_reason
+  examples: |
+    - Why I am getting error message?
+    - What is meaning of error message?
+    - What should I do when JCP Aura gives error message?
+    - How to resolve error message?
+    - Why does Aura show an error message?
+    - What does the error message from Aura mean?
+    - What should I do if Aura returns an error?
+    - How can I fix the error message in Aura?
+
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - good afternoon
+    - good night
+    - good evening
+    - namaste
+    - hi there
+    - hey there
+    - hello there
+    - greetings
+    - yo
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - take care
+    - talk later
+    - have a nice day
+    - have a good day
+    - have a pleasant day
+    - kind regards
+    - warm regards
+    - best regards
+    - farewell
+    - exit
+    - end
+    - stop
+    - exit
+    - quit
+    - close
+    - cancel
+    - terminate
+
+- intent: thanks
+  examples: |
+    - thank
+    - thanks
+    - thank you
+    - thx
+    - tysm
+    - great
+    - nice
+    - awesome
+    - cheers
+    - obliged
+    - thnx
+    - perfect
+    - appreciate
+    - got it
+    - ok
+    - okay
+
+- intent: smalltalk
+  examples: |
+    - how are you
+    - how's it going

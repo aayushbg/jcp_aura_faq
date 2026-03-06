@@ -1,0 +1,107 @@
+version: "3.1"
+
+rules:
+
+- rule: JCP Aura information
+  steps:
+    - intent: ask_jcp_aura_info
+    - action: utter_jcp_aura_info
+
+- rule: Aura capabilities
+  steps:
+    - intent: ask_aura_capabilities
+    - action: utter_aura_capabilities
+
+- rule: Aura key features
+  steps:
+    - intent: ask_aura_key_features
+    - action: utter_aura_key_features
+
+- rule: Aura KPIs
+  steps:
+    - intent: ask_aura_kpis
+    - action: utter_aura_kpis
+
+- rule: JCP modules
+  steps:
+    - intent: ask_jcp_modules
+    - action: utter_jcp_modules
+
+- rule: How to interact with Aura
+  steps:
+    - intent: ask_how_to_interact_aura
+    - action: utter_how_to_interact_aura
+
+- rule: Aura Access vs Insight
+  steps:
+    - intent: ask_aura_access_vs_insight
+    - action: utter_aura_access_vs_insight
+
+- rule: Aura feedback
+  steps:
+    - intent: ask_aura_feedback
+    - action: utter_aura_feedback
+
+- rule: Explain Aura prompting framework
+  steps:
+    - intent: aura_prompting_guidance
+    - action: utter_aura_prompting_guidance
+
+- rule: Explain how Aura differs from normal chatbots
+  steps:
+    - intent: aura_telecom_specialization
+    - action: utter_aura_telecom_specialization
+
+- rule: Respond with Aura supported modules
+  steps:
+    - intent: ask_aura_supported_modules
+    - action: utter_ask_aura_supported_modules
+
+- rule: Respond with AirFiber ODCPE Sub6 FWA support details
+  steps:
+    - intent: ask_airfiber_odcpe_supported_types
+    - action: utter_ask_airfiber_odcpe_supported_types
+
+- rule: Respond with UBR supported types information
+  steps:
+    - intent: ask_ubr_supported_types
+    - action: utter_ask_ubr_supported_types
+
+- rule: Respond with complaints capabilities
+  steps:
+    - intent: ask_complaints_capabilities
+    - action: utter_ask_complaints_capabilities
+
+- rule: Respond with Aura prompt style guidance
+  steps:
+    - intent: ask_prompt_style_for_aura_questions
+    - action: utter_ask_prompt_style_for_aura_questions
+
+- rule: Respond with Aura error message explanation
+  steps:
+    - intent: ask_aura_error_message_reason
+    - action: utter_ask_aura_error_message_reason
+
+- rule: Greet user
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- rule: Say goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+- rule: Thank you
+  steps:
+    - intent: thanks
+    - action: utter_thanks
+
+- rule: Small talk
+  steps:
+    - intent: smalltalk
+    - action: utter_smalltalk
+
+- rule: Fallback
+  steps:
+    - action: utter_fallback
